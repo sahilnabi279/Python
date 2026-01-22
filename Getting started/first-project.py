@@ -1,0 +1,7 @@
+print("hello")
+print('i am')
+print("this", "Is")
+print("this" "Is")
+print(25)
+print(20+10)
+print(20-10)
